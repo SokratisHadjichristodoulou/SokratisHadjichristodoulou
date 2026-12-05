@@ -3,7 +3,7 @@
 **Software engineer working across full-stack web development and applied machine learning.**
 I build products end to end, from the database and the API to the interface people use, and I bring machine learning into them where it earns its place.
 
-📍 Lisbon, Portugal (from January 2027) · 🇨🇾 From Cyprus · 🎓 BSc Data Science & Artificial Intelligence, Maastricht University
+📍 Lisbon, Portugal · 🇨🇾 From Cyprus · 🎓 BSc Data Science & Artificial Intelligence, Maastricht University
 
 **Open to full-time roles and freelance projects.** [Let's talk on LinkedIn](https://www.linkedin.com/in/socrates-hadjichristodoulou/).
 
